@@ -1,15 +1,12 @@
-# Section: Conclusion
+# Conclusion
 
-Use the three-part close:
+Job:
 
-1. restate the central contribution
-2. summarize the key evidence or outcome
-3. state the implication with a boundary
+- Close the education paper with the contribution, evidence basis, limitation, and future meaning.
+- Avoid a generic summary or reform slogan.
 
-Do not introduce new data in the conclusion. Always run an overclaim check here.
+Fixes:
 
-## Overclaim check
-
-- Does each claim trace back to evidence in this paper?
-- Are mechanism words (`demonstrates`, `proves`, `establishes`) backed by the right study design?
-- Is the scope of the implication narrower than or equal to the scope of the evidence?
+- State what the paper adds to education theory, method, practice, or policy.
+- Keep future work concrete and tied to the study boundary.
+- Do not turn limited evidence into universal educational prescription.

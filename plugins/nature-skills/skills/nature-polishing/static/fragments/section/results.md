@@ -1,30 +1,14 @@
-# Section: Results
+# Results / Findings
 
-Results are a summary of the data collected to address the problem stated in the Introduction.
+Job:
 
-Results writing should:
+- Present evidence in the order required by the research question.
+- Keep interpretation controlled and separate from broader implications.
+- Do not bury the main finding, theme, comparison, or pattern.
 
-- stay mainly in past tense
-- report what was observed, under what conditions, and with what quantitative support
-- use statistics correctly and sparingly
-- use supplementary data sparingly
+Fixes:
 
-Results should answer `what happened`, not `what it ultimately means`.
-
-## Sentence syntax (Results vs Discussion)
-
-Results sentences usually report:
-
-- `was detected`
-- `increased`
-- `showed`
-- `enabled`
-- `achieved`
-
-Do not let a Results paragraph drift into Discussion syntax (`may reflect`, `suggests that`, `is likely due to`) unless the transition is intentional.
-
-## Common failure modes
-
-- Interpreting findings inline instead of in Discussion.
-- Citing supplementary data when the result should stand in the main text.
-- Vague comparisons (`higher than control`) without effect size or test.
+- Start each paragraph with the finding, then evidence.
+- Use quantitative values precisely and preserve statistical meaning.
+- For qualitative findings, pair each theme with analytic interpretation and evidence type. Do not fabricate quotes.
+- Keep practice, policy, and theory implications for Discussion unless the section convention permits short interpretation.

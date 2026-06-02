@@ -1,26 +1,14 @@
-# Section: Materials and Methods
+# Methods
 
-Methods should be specific, complete, transparent, and reproducible.
+Job:
 
-Another group should be able to determine:
+- Make the education study transparent, credible, and aligned with its research questions.
+- Explain who or what was studied, in what context, with what data, by what procedure, and through what analysis.
 
-- whether the work conforms to ethical norms
-- what materials and conditions were used
-- which key parameters, controls, and replicates were used
-- how data were processed and analysed
-- which statistical tests and software versions were used
+Fixes:
 
-It is acceptable to abbreviate by citing an earlier report only when that report truly contains the necessary detail.
-
-## Forbidden vague phrases
-
-Never leave wording such as:
-
-- `under standard conditions`
-- `using routine methods`
-- `data were analyzed statistically`
-- `differences were significant`
-- `samples were randomly assigned`
-- `the method was validated`
-
-Replace them with the actual reproducible information.
+- Preserve exact method meaning. Do not add instruments, statistics, coding procedures, reliability tests, or ethics approvals not present in the draft.
+- Clarify participants, setting, sampling, intervention or learning activity, instruments/data sources, procedure, analysis, and ethics.
+- For quantitative work, align variables, model, assumptions, and inference.
+- For qualitative work, align data source, coding/analysis, trustworthiness, and reflexivity.
+- For mixed methods, state design sequence and integration point.

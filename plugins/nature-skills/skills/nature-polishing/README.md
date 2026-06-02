@@ -1,20 +1,20 @@
 # `nature-polishing` skill
 
-An academic-writing skill for polishing, restructuring, and translating manuscript prose into concise `Nature`-leaning English.
+An education-research writing skill for polishing, restructuring, and translating manuscript prose for Chinese CSSCI-style education papers and English APA/SSCI-style education journals.
 
-Source hierarchy:
+## Source hierarchy
 
-- `Main strategy`: the course notes in `Chapter1-Week1-7 full version.pdf`
-- `Published article patterns`: curated Nature and Nature Communications examples
-- `Reference support`: `Academic-Phrasebank-Navigable-PDF-2023.pdf`
+- `Main strategy`: education research argument alignment, from problem consciousness to research question, method, evidence, and bounded implications.
+- `Paper-type support`: quantitative, qualitative, mixed-methods, literature review, and conceptual education papers.
+- `Reference support`: education-focused phrase, literature review, theory, method, CSSCI, and Chinese-to-English repair patterns.
 
 ## What changed
 
-- The main `SKILL.md` now follows the first PDF's architecture: paper type, reader workflow, hourglass structure, writing order, section responsibilities, intellectual debt, and AI/ethics boundaries.
-- Article-level polishing can now use the published-paper pattern reference for abstracts, introductions, Results, Discussions, conclusions, and titles.
-- The reference folder now serves a narrower role: phrase families, move templates, and style checks derived from the second PDF.
-- The skill now distinguishes `research papers` from `methods papers`.
-- The skill treats `core argument ownership` as a central rule, not a side note.
+- The Router now detects education paper type, section, language, and target style.
+- Nature/Nature Communications article-pattern branches were removed.
+- LaTeX layout/typesetting handling was removed from this skill.
+- Education-specific sections were added for literature review and theoretical framework.
+- The skill now distinguishes quantitative, qualitative, mixed-methods, review, and conceptual education papers.
 
 ## File structure
 
@@ -22,47 +22,46 @@ Source hierarchy:
 nature-polishing/
 ├── SKILL.md
 ├── README.md
+├── manifest.yaml
+├── static/
 └── references/
-    ├── published-article-patterns.md
-    ├── phrasebank-playbook.md
-    ├── section-moves.md
-    ├── style-guardrails.md
-    ├── writing-strategy.md
-    └── latex-layout.md
+    ├── chinese-education-writing.md
+    ├── education-argument.md
+    ├── education-phrasebank.md
+    ├── literature-and-theory.md
+    └── methods-reporting.md
 ```
 
 ## When to use
 
-- polishing an abstract, introduction, results, discussion, conclusion, or title
-- polishing a methods section or a methods paper with fair-comparison logic
-- translating Chinese academic text into publishable English
+- polishing an education research abstract, introduction, literature review, theoretical framework, methods, findings/results, discussion, conclusion, or title
+- polishing quantitative, qualitative, mixed-methods, review, or conceptual education papers
+- translating Chinese education research text into publishable English
+- tightening Chinese CSSCI-style education prose
 - tightening section logic before submission
 - softening overclaims and fixing evidence-weighted language
-- making prose read more like strong journal English without inventing content
-- fixing LaTeX layout/typesetting (排版): loose or sparse pages, stranded section headings, figures that don't fill the page or split across pages, "Float too large", multi-panel arrangement, sparse Supplementary Information
+- making prose read like strong education-journal writing without inventing content
 
 ## Design intent
 
 The skill should:
 
 - preserve facts, citation intent, and author responsibility
-- make the first PDF the governing writing strategy
-- improve rhetorical sequencing at paragraph level
+- foreground educational problem, research question, theory, method, evidence, and bounded implication
+- improve rhetorical sequencing at paragraph and section level
 - keep sentences short and readable
-- use the second PDF only as the phrase and reference layer
-- avoid generic AI prose and unsupported claims
+- avoid generic AI prose, policy slogans, and unsupported causal claims
 
 ## Reference map
 
-- `section-moves.md`: section order and move patterns
-- `published-article-patterns.md`: writing patterns from curated Nature and Nature Communications articles
-- `phrasebank-playbook.md`: hedging, transitions, evidence, limitations, future work
-- `style-guardrails.md`: British style, articles, abbreviations, units, register, overclaim control
-- `writing-strategy.md`: paragraph- and section-level argument logic
-- `latex-layout.md`: LaTeX float/page typesetting — top-aligned float glue, the `\clearpage`+`[H]` heading-figure unit, `placeins` caveats, regenerating wide-and-short figures taller at the source, multi-panel stacking, and a render-and-contact-sheet diagnosis workflow
+- `education-argument.md`: education problem, research question, contribution, and implication alignment
+- `literature-and-theory.md`: literature synthesis and theoretical framework repair
+- `methods-reporting.md`: quantitative, qualitative, mixed-methods, and ethics reporting checks
+- `education-phrasebank.md`: education-focused phrase patterns for gap, evidence, causality, implications, and limitations
+- `chinese-education-writing.md`: CSSCI register and Chinese-to-English education terminology repair
 
 ## Notes
 
-- The skill is designed for polishing and restructuring, not for fabricating scientific content.
+- The skill is designed for polishing and restructuring, not for fabricating education research content.
 - The main strategic rules live in `SKILL.md`; the reference files should not overrule them.
 - The reference files are intentionally selective. They are meant to guide choices, not to encourage boilerplate copying.

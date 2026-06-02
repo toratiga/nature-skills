@@ -1,8 +1,8 @@
 name: nature-polishing
-version: 6.1.0
+version: 7.0.0-education
 description: >
   Declarative manifest for the static/dynamic split. SKILL.md uses this to
-  decide which fragments to load for a given polishing request.
+  decide which fragments to load for a given education-research polishing request.
 
 always_load:
   # Shared layer — common to nature-polishing and nature-writing
@@ -18,15 +18,22 @@ always_load:
 axes:
   paper_type:
     detect: |
-      Decide what kind of paper or section is being polished. Default to research.
-      Use the user's stated framing first; fall back to inference from the text.
+      Decide what kind of education research paper or section is being polished.
+      Use the user's stated method first; fall back to inference from the text.
+      Map survey, experiment, quasi-experiment, SEM, regression, scale-development,
+      or evaluation papers to quantitative. Map interview, observation, discourse
+      analysis, ethnography, case study, grounded theory, or phenomenology to
+      qualitative. Map papers combining statistical and qualitative evidence to
+      mixed-methods. Map systematic, scoping, integrative, narrative reviews, or
+      meta-analyses to review. Map theory, framework, policy-argument, or
+      conceptual analysis papers to conceptual.
     values:
-      research:       static/fragments/paper_type/research.md
-      methods:        static/fragments/paper_type/methods.md
-      hypothesis:     static/fragments/paper_type/hypothesis.md
-      algorithmic:    static/fragments/paper_type/algorithmic.md
+      quantitative:   static/fragments/paper_type/quantitative.md
+      qualitative:    static/fragments/paper_type/qualitative.md
+      mixed-methods:  static/fragments/paper_type/mixed-methods.md
       review:         static/fragments/paper_type/review.md
-    default: research
+      conceptual:     static/fragments/paper_type/conceptual.md
+    default: quantitative
     multi: false
 
   section:
@@ -37,47 +44,48 @@ axes:
     values:
       abstract:       static/fragments/section/abstract.md
       intro:          static/fragments/section/intro.md
+      literature-review: static/fragments/section/literature-review.md
+      theoretical-framework: static/fragments/section/theoretical-framework.md
+      methods:        static/fragments/section/methods.md
       results:        static/fragments/section/results.md
       discussion:     static/fragments/section/discussion.md
       conclusion:     static/fragments/section/conclusion.md
       title:          static/fragments/section/title.md
-      methods:        static/fragments/section/methods.md
     multi: true
 
   language:
     detect: |
       Detect the source language of the draft. Use zh-to-en when the draft
-      is Chinese or shows strong Chinese-influenced English structure.
-      Otherwise use en.
+      is Chinese, mixed Chinese-English, or shows strong Chinese-influenced
+      academic structure. Otherwise use en.
     values:
       en:             static/fragments/language/en.md
       zh-to-en:       static/fragments/language/zh-to-en.md
     default: en
     multi: false
 
-  journal:
+  target_style:
     detect: |
-      Use the journal value the user names. If the user says "Nature-family"
-      generically or names a Nature subjournal, use nature. If they name
-      Nature Communications, use nat-comms. Otherwise generic.
+      Use the target style the user names. Use cssci for Chinese education
+      journals, 教育学报/教育研究-style prose, or Chinese thesis chapters.
+      Use apa-ssci for English education journals, learning sciences,
+      educational psychology, or APA-style social-science prose. Otherwise generic.
     values:
-      nature:         static/fragments/journal/nature.md
-      nat-comms:      static/fragments/journal/nat-comms.md
-      generic:        static/fragments/journal/generic.md
+      apa-ssci:       static/fragments/target_style/apa-ssci.md
+      cssci:          static/fragments/target_style/cssci.md
+      generic:        static/fragments/target_style/generic.md
     default: generic
     multi: false
 
 references:
   on_demand:
-    - condition: needs Nature/Nature Communications article-level patterns for abstracts, intros, Results openings, Discussion, conclusions, titles
-      path: references/published-article-patterns.md
-    - condition: needs section-specific move orders or phrase patterns
-      path: references/section-moves.md
-    - condition: needs hedging, transition, evidence, limitation, future-work phrases
-      path: references/phrasebank-playbook.md
-    - condition: needs academic style, register, article use, or mechanics checks
-      path: references/style-guardrails.md
-    - condition: needs deeper writing-strategy principles
-      path: references/writing-strategy.md
-    - condition: needs LaTeX layout/typesetting help (排版) — loose or sparse pages, stranded section headings, figures that don't fill the page or split across pages, "Float too large", multi-panel figure arrangement, or Supplementary Information that looks empty
-      path: references/latex-layout.md
+    - condition: needs education-research argument structure, research-question alignment, contribution framing, or significance sharpening
+      path: references/education-argument.md
+    - condition: needs literature review synthesis, theoretical framework repair, concept distinction, or prior-research positioning
+      path: references/literature-and-theory.md
+    - condition: needs quantitative, qualitative, mixed-methods, intervention, or survey reporting checks
+      path: references/methods-reporting.md
+    - condition: needs cautious causal language, evidence-weighted claims, limitations, transitions, or phrase-level alternatives
+      path: references/education-phrasebank.md
+    - condition: needs Chinese education-journal prose, CSSCI register, or Chinese-to-English education terminology repair
+      path: references/chinese-education-writing.md

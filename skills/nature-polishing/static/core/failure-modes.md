@@ -1,20 +1,27 @@
-# Diagnose failure mode before editing
+# Diagnose Failure Mode Before Editing
 
 Before rewriting, identify the main problem:
 
-- wrong paper type logic
-- missing gap or poor positioning
+- wrong education paper type logic
+- educational problem stated too broadly
+- missing research question or question not aligned with methods
+- missing gap or poor positioning in prior education research
+- literature review as annotated bibliography rather than synthesis
+- theory named but not used analytically
+- method description lacks participants, context, procedure, instruments, coding, validity, reliability, or ethics
 - claim without evidence
 - evidence without a clear claim
+- causal wording unsupported by design
+- implications overreach beyond the study context
 - missing boundary or limitation
-- Results and Discussion mixed together
+- Results/Findings and Discussion mixed together
 - weak title or abstract signal
-- inconsistent terminology, abbreviations, units, or notation across sections
+- inconsistent terminology, abbreviations, constructs, instruments, populations, or theories across sections
 - sentence-level clutter only
 
 Prioritize fixes in this order:
 
-`paper type -> section job -> paragraph logic -> claim/evidence/boundary -> sentence polish`
+`paper type -> section job -> research question alignment -> theory/evidence/boundary -> sentence polish`
 
 Do not sentence-polish a draft whose section job is wrong. Surface the structural problem first, then polish.
 

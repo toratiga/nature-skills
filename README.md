@@ -194,7 +194,7 @@ In that case:
 | Skill | Status | Purpose | Trigger keywords |
 |-------|--------|---------|-----------------|
 | [`nature-figure`](skills/nature-figure/README.md) | Stable | Nature/high-impact Python or R figure workflow with bundled figures4papers demos | "Nature figure", "publication plot", "scientific figure", "figures4papers" |
-| [`nature-polishing`](skills/nature-polishing/README.md) | Stable | Academic prose polishing to *Nature* style | "Nature style", "polish", "academic writing" |
+| [`nature-polishing`](skills/nature-polishing/README.md) | Custom | Education research polishing for CSSCI / APA / SSCI manuscripts | "education论文", "教育学论文", "教育研究", "CSSCI", "APA", "论文润色" |
 | [`nature-writing`](skills/nature-writing/README.md) | Draft | Nature-style manuscript section drafting and argument restructuring | "Nature writing", "write abstract", "write introduction", "manuscript draft" |
 | [`nature-reviewer`](skills/nature-reviewer/README.md) | Draft | Nature-style reviewer assessment with 3 referee reports and a cross-review synthesis | "Nature reviewer", "pre-submission review", "reviewer report", "peer-review critique", "审稿人视角评估" |
 | [`nature-citation`](skills/nature-citation/README.md) | Beta | Strict Nature / CNS-family citation retrieval with ENW, RIS, and Zotero RDF export | "Nature citation", "CNS citation", "text citation", "supporting references", "Zotero RDF" |
@@ -269,30 +269,26 @@ illustration, fill-between area, log-scale bar, GridSpec multi-panel.
 
 ## nature-polishing
 
-**What it does** — Transforms academic draft text (including Chinese → English translation)
-into prose matching *Nature* journal conventions: ≤ 30-word sentences, section-aware
-tense and hedging, precise vocabulary, correct citation practice, and British English.
+**What it does** — Polishes, restructures and translates education research prose for
+Chinese CSSCI-style education papers and English APA/SSCI-style education journals,
+with special attention to research question alignment, theory-evidence fit, method
+reporting, cautious causal language and bounded implications.
 
-**Built from** — A graduate-level scientific English writing course, Academic Phrasebank,
-and close reading of curated *Nature* and *Nature Communications* research articles
-across materials, energy systems, construction decarbonization and machine learning.
+**Built from** — Education research argument logic rather than Nature article patterns:
+educational problem → scholarly gap → research question → theory/concept → method →
+evidence → bounded implication.
 
 **Key rules enforced**
 
 | Domain | Core rule |
 |--------|-----------|
-| Sentence length | Every sentence ≤ 30 words; count individually; last sentence most likely to fail |
-| Hedging calibration | Match claim strength to evidence: *demonstrate* → *suggest* → *may reflect* |
-| Section tense | Results = past tense + quantitative detail; Discussion = hedging + mechanism |
-| Citation integrity | Cite only sources personally read and verified; four attribution types |
-| Overclaim detection | Flag absolutes, unwarranted causation, scope expansion, unverified "first" claims |
-| British English | signalling, colour, analyse, programme, modelling, behaviour |
-
-**12-step polishing workflow**
-
-Sentence split → Section ID → Hourglass check → Tense audit → Sentence edit →
-Vocabulary upgrade → Template check → Citation audit → House style → Overclaim →
-Proofreading → Plain-text output
+| Paper type | Route quantitative, qualitative, mixed-methods, review and conceptual papers differently |
+| Research question | Keep question, theory, method and evidence aligned |
+| Literature review | Turn annotated bibliography into synthesis around debates, gaps and warrants |
+| Theory | Use theory analytically, not decoratively |
+| Methods | Preserve participants, context, procedure, instruments, coding, validity, reliability and ethics |
+| Claims | Avoid unsupported causality, policy certainty and slogan-like significance |
+| Language | Repair Chinese education prose and Chinese-to-English education terminology consistently |
 
 **Reference files**
 
@@ -303,12 +299,11 @@ skills/nature-polishing/
 ├── manifest.yaml
 ├── static/
 └── references/
-    ├── latex-layout.md
-    ├── published-article-patterns.md
-    ├── phrasebank-playbook.md
-    ├── section-moves.md
-    ├── style-guardrails.md
-    └── writing-strategy.md
+    ├── chinese-education-writing.md
+    ├── education-argument.md
+    ├── education-phrasebank.md
+    ├── literature-and-theory.md
+    └── methods-reporting.md
 ```
 
 ---

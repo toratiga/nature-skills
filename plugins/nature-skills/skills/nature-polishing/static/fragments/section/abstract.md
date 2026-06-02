@@ -1,20 +1,14 @@
-# Section: Abstract
+# Education Research Abstract
 
-The abstract is a mini-paper:
+Job:
 
-`context/problem -> gap/objective -> approach -> key results -> implication`
+- Give educational context, research gap, question or purpose, method, key finding, and implication quickly.
+- Put the study's contribution before procedural detail.
+- Avoid overclaiming novelty, causality, or policy impact.
 
-It should answer:
+Fixes:
 
-1. What question was addressed?
-2. How was it addressed?
-3. What was found?
-4. Why should anyone care?
-
-Some journals require a strict abstract format. Follow the journal if it conflicts with the generic pattern. (See the loaded `journal/*.md` fragment for journal-specific constraints.)
-
-## Polishing priorities
-
-- Cut sentences that summarize background that the title already implies.
-- Make the gap and the contribution one short, locatable sentence each.
-- The last sentence should state significance, not repeat the result.
+- If the draft starts with broad education reform background, compress it into a specific problem.
+- If methods are too long, keep design, participants/context, data source, and analysis only when needed for trust.
+- If findings are vague, ask for the missing result, theme, or effect instead of inventing one.
+- If implications outrun evidence, bound them by context, population, or design.

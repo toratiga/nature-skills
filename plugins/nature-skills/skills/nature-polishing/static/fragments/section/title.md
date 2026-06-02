@@ -1,17 +1,13 @@
-# Section: Title
+# Title
 
-A strong title should:
+Job:
 
-- tell the reader what to expect
-- avoid unnecessary technical language
-- be easy to search
-- be substantiated by data
-- create curiosity without sacrificing credibility
+- Signal topic, population/context, method or key construct, and contribution when possible.
+- Keep it specific and searchable for education databases.
+- Avoid hype, policy slogans, and vague reform language.
 
-Use `curiosity with credibility`, not empty cleverness. A hook is only acceptable if the claim remains fully defensible.
+Fixes:
 
-## Polishing approach
-
-- If asked for alternatives, generate 3-5 candidates spanning declarative, question, and finding-led patterns; mark the most defensible.
-- Strip jargon that the target journal's general audience would not recognize.
-- Verify every quantitative claim in the title against the manuscript.
+- Remove empty intensifiers such as innovative, high-quality, deep, or transformative unless the evidence truly supports them.
+- Prefer concrete educational nouns over abstract claims.
+- If a subtitle helps, use it to clarify context, population, method, or scope.
